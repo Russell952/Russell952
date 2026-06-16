@@ -12,7 +12,7 @@ I'm a frontend developer passionate about building modern, responsive, and user-
 * 💻 Frontend Developer
 * ⚛️ Working with React, JavaScript, HTML, and CSS
 * 🔄 Version control with Git & GitHub
-* 📚 Currently learning Next.js and advanced React concepts
+* 📚 Currently learning state management, Javascript best practices
 * 🎯 Open to internship and junior frontend opportunities
 
 ---
@@ -32,6 +32,7 @@ I'm a frontend developer passionate about building modern, responsive, and user-
 * GitHub
 * VS Code
 * REST APIs
+
 
 ---
 
@@ -76,6 +77,10 @@ An application that allows users to search and discover images through API integ
 * User-friendly experience
 
 ---
+
+## 💡 Development Approach
+
+I enjoy learning by building real-world projects. Alongside traditional development practices, I leverage AI-assisted tools to accelerate learning, solve problems, and explore new technologies while maintaining an understanding of the underlying implementation.
 
 ## 📈 Current Goals
 
